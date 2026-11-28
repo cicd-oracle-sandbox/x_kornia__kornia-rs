@@ -1,0 +1,4 @@
+upstream: https://github.com/kornia/kornia-rs
+commit: 26be5ab54ecaa7c467deebb70ab37f937e6b393f
+license: Apache-2.0
+Unmodified snapshot except that .github/workflows was emptied and .github/dependabot.yml was removed (so Dependabot does not open PRs in the sandbox).
